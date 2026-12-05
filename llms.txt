@@ -1,0 +1,41 @@
+# Red Hat資格クイズ
+
+> 「Red Hat資格クイズ」は、全300問を収録したブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。Red Hat Certified System Administrator（RHCSA）とRed Hat Certified Engineer（RHCE）の対策クイズ。各カテゴリ150問から50問ランダム出題。
+
+- 収録問題数: 300問
+- 形式: 選択式クイズ（ブラウザで動作・無料・登録不要）
+
+## ページ
+
+- [Red Hat資格クイズ](https://red-hat-quiz.vercel.app/): Red Hat Certified System Administrator（RHCSA）とRed Hat Certified Engineer（RHCE）の対策クイズ。各カテゴリ150問から50問ランダム出題。
+
+## 例題
+
+- Q. RHCE 第1問：Ansibleの管理対象ホスト一覧を定義するものは？
+  - 選択肢: インベントリ / Playbook / Role / Handler
+  - 正解: インベントリ
+- Q. RHCE 第14問：テンプレート展開に使う代表的なモジュールは？
+  - 選択肢: template / copy / file / lineinfile
+  - 正解: template
+- Q. RHCE 第27問：Roleのタスクを置く標準ディレクトリは？
+  - 選択肢: tasks / handlers / defaults / templates
+  - 正解: tasks
+- Q. RHCE 第40問：タグ指定実行に使うオプションは？
+  - 選択肢: --tags / --labels / --only / --tasks
+  - 正解: --tags
+- Q. RHCE 第53問：Ansibleで単発コマンドを実行する形式は？
+  - 選択肢: ad-hocコマンド / role依存関係 / handler通知 / template展開
+  - 正解: ad-hocコマンド
+
+## よくある質問
+
+- 「Red Hat資格クイズ」は無料で使えますか？
+  - はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。
+- 問題は何問ありますか？
+  - 全300問を収録しています（2つの問題セット）。
+- スマートフォンでも解けますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
